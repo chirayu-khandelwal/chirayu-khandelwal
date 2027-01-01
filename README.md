@@ -11,15 +11,35 @@ Building vertical SaaS and AI systems in **Chhatrapati Sambhajinagar, Maharashtr
 
 ---
 
-## What I Build
+## Live Products & Plans
 
-Bootstrapped, self-funded, 3 co-founders at [SnxwFairies Innovations](https://www.snxwfairies.com) — shipping focused software for Indian businesses:
+Bootstrapped, self-funded, 3 co-founders at [SnxwFairies Innovations](https://www.snxwfairies.com) — building practical software for Indian businesses:
 
-- **[CCTV ERP](https://cctverp.com)** ([LinkedIn](https://www.linkedin.com/company/cctverp/)) — Cloud ERP for Indian CCTV & electronic-security integrators (Enquiry, BOQ, POs, Serial Stock, GST, AMC).
-- **[HexaBid](https://hexabid.in)** ([LinkedIn](https://www.linkedin.com/company/hexabid/)) — Tender & bid management platform for Indian contractors (GeM & eProc discovery, evidence vault, eligibility, margins).
-- **[SnxwBoard](https://github.com/SnxwFairies-Innovations-Private-Limited/snxwboard)** — Open-source agentic workspace & orchestration control plane.
+| Product | Status | Plans & Direct Access |
+|---|---|---|
+| **[CCTV ERP](https://cctverp.com)** ([LinkedIn](https://www.linkedin.com/company/cctverp/)) | **Live in Production** | Pro Monthly **₹999/mo + 18% GST** · Pro Annual **₹9,999/yr + 18% GST** *(2 months free)* · [Free Public Sandbox](https://cctverp.com/demo) |
+| **[HexaBid](https://hexabid.in)** ([LinkedIn](https://www.linkedin.com/company/hexabid/)) | **Live in Production** | Free public [GeM CCTV Tender Discovery](https://hexabid.in/cctv-tenders) & daily alerts · Self-serve contractor plans going live next |
+| **[SnxwBoard](https://github.com/SnxwFairies-Innovations-Private-Limited/snxwboard)** | **Open Source** | Go + Cloudflare agentic workspace & orchestration control plane ([snxwboard.app](https://snxwboard.app)) |
 
-## Stack
+---
+
+## Completed Milestones
+
+- Incorporated **SnxwFairies Innovations Private Limited** (Dec 2025, Chhatrapati Sambhajinagar) and launched [snxwfairies.com](https://www.snxwfairies.com).
+- Shipped **CCTV ERP** end-to-end: Enquiry, BOQ, Quotes, Sales & Purchase Orders, Serial-Number Stock, RMA/Warranty, GST & Tally-ready accounting, Multi-site AMC, public `/demo` sandbox, Razorpay live checkout, and All-GeM OEM Catalogue v2 Phase 1.
+- Shipped **HexaBid** tender discovery (`hexabid.in/cctv-tenders`), evidence vault, eligibility checks, and 1-click BOQ handoff into CCTV ERP.
+- Open-sourced **SnxwBoard** and **BloodBoard** for multi-agent engineering operations.
+
+## Currently Building & Going Live Next
+
+- **HexaBid Paid Self-Serve Go-Live:** Razorpay merchant activation + expanded contractor bid workflows.
+- **CCTV ERP Lite & OEM Ecosystem:** Mobile-first Android field companion (`cctverp.info`) + expanded OEM/distributor catalogues.
+- **Next-Wave Products:** **Verba** ([verbaa.in](https://verbaa.in), real-time B2B AI speech interpreter), **WorkID** ([myworkid.in](https://myworkid.in), consent-aware employment verification), and **RevorAI** ([revorai.in](https://revorai.in), autonomous growth ops with human approval gates).
+- **Vertical Expansion:** Bringing the same vertical ERP foundation to **Solar EPC** and Indian MEP contractors.
+
+---
+
+## Production Stack
 
 - **Edge & Frontend:** TypeScript, Next.js (OpenNext), Cloudflare Workers, R2, D1
 - **Backend & Systems:** Go, Python (FastAPI) on Google Cloud Run
